@@ -12,7 +12,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 .aurora{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(56rem 36rem at 80% -8%,color-mix(in srgb,var(--ac) 24%,transparent),transparent 62%),radial-gradient(36rem 26rem at 0% 22%,color-mix(in srgb,var(--gold) 13%,transparent),transparent 62%);animation:drift 18s ease-in-out infinite alternate}
 .aurora::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--bd) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,var(--bd) 1px,transparent 1px) 0 0/56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 0,#000 0,transparent 68%);mask-image:radial-gradient(ellipse at 50% 0,#000 0,transparent 68%);opacity:.55}
 @keyframes drift{to{transform:translate3d(-2%,2%,0) scale(1.06)}}
-.nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(94vw,46rem);z-index:20;display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.45rem .5rem .45rem 1.1rem;border:1px solid var(--bd);border-radius:999px;background:color-mix(in srgb,var(--bg) 72%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(94vw,54rem);z-index:20;display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.45rem .5rem .45rem 1.1rem;border:1px solid var(--bd);border-radius:999px;background:color-mix(in srgb,var(--bg) 72%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
 .brand{font:800 1rem var(--disp);text-decoration:none;white-space:nowrap}
 .nav nav{display:flex;align-items:center;gap:.2rem}
 .nav nav a{text-decoration:none;color:var(--mut);font-size:.9rem;padding:.35rem .7rem;border-radius:99px;transition:color .2s,background .2s}
@@ -265,3 +265,6 @@ footer{padding:3rem 0 2.5rem;color:var(--mut);font-size:.9rem;text-align:center}
  .swipehint i{font-style:normal;animation:nudgex 1.4s ease-in-out infinite}
  .swipehint.gone{display:none}
 }
+
+/* Menu : tablettes */
+@media(min-width:48.01rem) and (max-width:62rem){.nav{gap:.4rem}.nav nav a{padding:.35rem .5rem;font-size:.85rem}.nav nav a[href*="github.com"]{display:none}}
