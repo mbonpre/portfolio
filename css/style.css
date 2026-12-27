@@ -268,3 +268,11 @@ footer{padding:3rem 0 2.5rem;color:var(--mut);font-size:.9rem;text-align:center}
 
 /* Menu : tablettes */
 @media(min-width:48.01rem) and (max-width:62rem){.nav{gap:.4rem}.nav nav a{padding:.35rem .5rem;font-size:.85rem}.nav nav a[href*="github.com"]{display:none}}
+
+/* Tourbillon d'accueil */
+.hero{position:relative;isolation:isolate;touch-action:pan-y}
+.swirl{position:absolute;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;z-index:-1;pointer-events:none;overflow:hidden;opacity:0;transition:opacity 1.8s var(--ease);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 78%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 78%,transparent)}
+.swirl.on{opacity:1}
+.swirl canvas{display:block;width:100%;height:100%}
+.hero.drag{-webkit-user-select:none;user-select:none;cursor:grabbing}
+@media (prefers-reduced-motion:reduce){.swirl{transition:none}}

@@ -1,296 +1,640 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Précieux Namboni · Développeur Full Stack &amp; Formateur</title>
-<meta name="description" content="Portfolio de Précieux Namboni, développeur Full Stack et formateur en développement web, backend, mobile et intégration IA à Parakou, Bénin.">
-<script src="js/boot.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Précieux Namboni · Développeur Full Stack &amp; Formateur">
-<meta property="og:description" content="Portfolio de Précieux Namboni, développeur Full Stack et formateur en développement web, backend, mobile et intégration IA à Parakou, Bénin.">
-<meta name="theme-color" content="#09090B">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%8C%A8%EF%B8%8F%3C/text%3E%3C/svg%3E">
-<link rel="canonical" href="https://precieux-namboni.netlify.app/">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:locale" content="fr_FR">
-<meta property="og:site_name" content="Précieux Namboni">
-<meta property="og:url" content="https://precieux-namboni.netlify.app/">
-<meta property="og:image" content="https://precieux-namboni.netlify.app/assets/img/projet-01.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Précieux Namboni","alternateName":["Namboni M'Bonkemou Précieux","Précieux Namboni M'Bonkemou","mbonpre"],"url":"https://precieux-namboni.netlify.app/","jobTitle":"Développeur Full Stack et formateur","description":"Développeur Full Stack, intégrateur de solutions IA et formateur en programmation à Parakou, Bénin.","address":{"@type":"PostalAddress","addressLocality":"Parakou","addressCountry":"BJ"},"alumniOf":{"@type":"CollegeOrUniversity","name":"IUT, Université de Parakou"},"knowsAbout":["Python","FastAPI","React","PostgreSQL","Laravel","Flutter","Intégration d'IA"],"sameAs":["https://github.com/mbonpre","https://www.linkedin.com/in/precieux-namboni","https://www.facebook.com/share/1AAg3Xg6MP/"]}
-</script>
-<meta name="google-site-verification" content="wy5coAqUuuPuoF_typWkQSgeFsa2c9cT7rDTMpywtSc">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>THÉO TOK — Mannequin & Modèle • Book Officiel</title>
+  <meta name="description" content="Book mannequin de Théo Tok, modèle basé à Parakou (Nord-Bénin). Éditorial, mode, création visuelle et campagnes commerciales." />
+  <meta name="theme-color" content="#0C0C0B" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="canonical" href="https://theo-tok-portfolio.netlify.app/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230C0C0B'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='42' text-anchor='middle' fill='%23CDA434'%3ET%3C/text%3E%3C/svg%3E" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Théo Tok — Mannequin & Modèle • Book Officiel" />
+  <meta property="og:description" content="Book, comp card et booking. Éditorial, mode, création visuelle et campagnes commerciales — Parakou, Bénin." />
+  <meta property="og:url" content="https://theo-tok-portfolio.netlify.app/" />
+  <meta property="og:image" content="https://theo-tok-portfolio.netlify.app/images/img_14.jpeg" />
+  <meta property="og:image:width" content="1080" />
+  <meta property="og:image:height" content="1440" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Théo Tok","jobTitle":"Mannequin & modèle artistique","url":"https://theo-tok-portfolio.netlify.app/","image":"https://theo-tok-portfolio.netlify.app/images/img_14.jpeg","email":"theodoretokpanou@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Parakou","addressCountry":"BJ"}}
+  </script>
+
+  <script>
+    document.documentElement.classList.add('js');
+    try { if (localStorage.getItem('theo-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+  </script>
+  <link rel="preload" as="image" href="images/img_14.jpeg" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js"></script>
 </head>
 <body>
-<div class="aurora" aria-hidden="true"></div>
-<nav class="mbar" aria-label="Actions rapides"><a class="btn pri" id="mbwa" href="#contact" rel="noopener">WhatsApp</a><a class="btn" href="#formations">Formations</a></nav>
-<div class="pbg" aria-hidden="true"></div>
-<header class="nav">
-  <a class="brand" href="#top">Précieux Namboni</a>
-  <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
-  <nav id="mainNav" aria-label="Navigation principale"><a href="#projets">Projets</a><a class="keep" href="#formations">Formations</a><a href="#avis">Avis</a><a href="#expertise">Expertise</a><a class="keep" href="#contact">Contact</a><a href="https://github.com/mbonpre" target="_blank" rel="noopener">GitHub</a><a href="assets/cv/CV_Namboni_Precieux.pdf" target="_blank" rel="noopener">CV</a><button id="theme" type="button" aria-label="Changer de thème">Thème</button></nav>
-</header>
+  <a href="#portfolio" class="skip-link">Aller au book</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-<main id="top">
-<div class="wrap">
-<div class="hero">
-  <div>
-    <p class="roleline">Développeur web full stack à Parakou</p>
-    <p class="badge"><i class="dot"></i>Disponible&nbsp;: missions à distance et stages</p>
-    <h1><span class="ln" style="--i:0">Je construis</span><span class="ln" style="--i:1">des outils <em>IA</em></span><span class="ln" style="--i:2">pour l’éducation</span><span class="ln" style="--i:3">au Bénin.</span></h1>
-    <p class="sub">Sites web, applications mobiles et assistants IA, de l’idée à la mise en ligne. Je forme aussi d’autres apprenants au développement.</p>
-    <div class="cta"><a class="btn pri" href="#projets">Voir mes projets →</a><a class="btn" href="#contact">Me contacter</a><a class="btn" href="assets/cv/CV_Namboni_Precieux.pdf" target="_blank" rel="noopener" aria-label="Télécharger le CV de Précieux Namboni (PDF)">Télécharger mon CV ↓</a></div>
-    
-  </div>
-
-  <div class="heroapp">
-    <span class="fl a">FastAPI</span><span class="fl b">LLM</span><span class="fl c">PostgreSQL</span>
-    <div class="app">
-      <div class="wbar" aria-hidden="true"><i></i><i></i><i></i><span class="url">orientation.demo · simulation</span></div>
-      <div class="abody">
-        <div class="ahead"><span class="lg">◆</span><div><strong>Assistant d’orientation</strong><small>Trouve la filière qui te correspond</small></div><span class="pill">Démo</span></div>
-        <p class="step"><span>1 · Choisis tes centres d’intérêt</span><button type="button" id="rnd">Profil aléatoire</button></p>
-        <div class="chips" id="chips" role="group" aria-label="Centres d’intérêt"></div>
-        <p class="step"><span>2 · Filières suggérées</span></p>
-        <ol class="res" id="res" aria-live="polite"></ol>
-        <p class="note">Simulation locale, sans IA. La version complète croise tes notes du bac et un modèle de langage.</p>
-      </div>
+  <nav id="site-nav" aria-label="Navigation principale">
+    <a href="#" class="logo">Théo Tok</a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="#portfolio">Book</a></li>
+        <li><a href="#mensurations">Comp Card</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#booking">Booking</a></li>
+      </ul>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Activer le thème clair" title="Changer de thème">☀</button>
+      <a href="#booking" class="btn-nav">Réserver</a>
     </div>
-  </div>
-</div>
+  </nav>
 
-<section id="projets">
-  <h2 class="rv">Ce que j’ai construit</h2>
-  <p class="lead rv">Six projets publics sur GitHub, du terminal aux sites utilisés en production.</p>
-  <div class="pgrid">
-
-    <article class="card big rv">
-      <div class="ctext">
-        <span class="st ok">● En ligne</span>
-        <h3>Club Anglais</h3>
-        <p class="role">Projet client · Développeur full stack</p>
-        <p>La plateforme du club d’anglais Young Eagles of English (Eagles Institute, Parakou)&nbsp;: publications, messagerie avec traduction intégrée, annuaire des membres, tableau de projets et administration. <span data-members>Plus de 85</span> membres inscrits.</p>
-        <ul class="tags"><li>React</li><li>Vite</li><li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL</li></ul>
-        <div class="links"><a href="https://www.internationalyee.com" rel="noopener">Voir le site →</a><a href="https://github.com/mbonpre/CLUB-ANGLAIS" rel="noopener">GitHub</a></div>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-role">Mannequin & Modèle • Book</div>
+        <h1>Théo Tok<span>Éditorial • Mode • Casting</span></h1>
+        <p>Modèle basé à Parakou (Nord-Bénin). Travail de posture, silhouette et présence caméra pour marques, créateurs et productions.</p>
+        <div class="hero-comp-strip" aria-label="Repères comp card">
+          <span>Taille <strong class="unit-val" data-cm="175" data-kind="height">1,75 m</strong></span>
+          <span>Épaule <strong class="unit-val" data-cm="48.26">48 cm</strong></span>
+          <span>Poitrine <strong class="unit-val" data-cm="91.44">91 cm</strong></span>
+          <span>Tour de taille <strong class="unit-val" data-cm="73.66">74 cm</strong></span>
+        </div>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn-primary">Consulter le book</a>
+          <a href="#booking" class="btn-secondary">Demander un booking</a>
+        </div>
       </div>
-      <div class="cmedia"><div class="win"><div class="wbar" aria-hidden="true"><i></i><i></i><i></i><span class="url">internationalyee.com</span></div>
-        <div class="car"><div class="track" tabindex="0">
-          <figure><img src="assets/img/projet-01.jpg" alt="Accueil du site Club Anglais : présentation du club et fil de la communauté" loading="lazy"></figure>
-          <figure><img src="assets/img/projet-02.jpg" alt="Messagerie du site Club Anglais avec traduction intégrée (noms masqués)" loading="lazy"></figure>
-          <figure><img src="assets/img/projet-03.jpg" alt="Espace d’administration : validation des comptes, test de niveau, annonces" loading="lazy"></figure>
-        </div><div class="ctl"><button type="button" data-d="-1" aria-label="Précédent">←</button><span class="cnt">1 / 3</span><button type="button" data-d="1" aria-label="Suivant">→</button></div></div></div></div>
-    
-    </article>
-
-    <article class="card big rv" style="--d:.04s">
-      <div class="ctext">
-        <span class="st ok">● En ligne</span>
-        <h3>Book d’un mannequin</h3>
-        <p class="role">Projet client · Développeur full stack</p>
-        <p>Portfolio mobile d’abord pour Théo Tok, mannequin à Parakou&nbsp;: book filtrable, lightbox (clavier et balayage), comp card de 14 mesures et formulaire de booking par WhatsApp ou e-mail. Un espace d’administration sécurisé lui permet de gérer lui-même ses photos.</p>
-        <ul class="tags"><li>HTML / CSS</li><li>JavaScript</li><li>Supabase</li><li>PostgreSQL</li><li>Netlify</li></ul>
-        <div class="links"><a href="https://theo-tok-portfolio.netlify.app" rel="noopener">Voir le site →</a><a href="https://github.com/mbonpre/theo-tok-portfolio" rel="noopener">GitHub</a></div>
+      <div class="hero-visual" id="hero-visual" role="button" tabindex="0" aria-label="Rejouer l'animation d'entrée" title="Cliquer pour rejouer l'animation">
+        <img src="images/img_14.jpeg" width="1080" height="1440" fetchpriority="high" decoding="async" alt="Théo Tok — Portrait mannequin en costume métallique" />
       </div>
-      <div class="cmedia"><div class="win"><div class="wbar" aria-hidden="true"><i></i><i></i><i></i><span class="url">theo-tok-portfolio.netlify.app</span></div>
-        <div class="car"><div class="track">
-          <figure><img src="assets/img/projet-theo.jpg" alt="Théo Tok, mannequin à Parakou : portrait en chemise jaune, lunettes et casquette" style="object-position:50% 18%" loading="lazy"></figure>
-        </div><div class="ctl" hidden><span class="cnt"></span></div></div></div></div>
-    </article>
+    </section>
 
-    <article class="card rv" style="--d:.08s">
-      <div class="cmedia" style="padding:1rem 1rem 0"><div class="win"><div class="wbar" aria-hidden="true"><i></i><i></i><i></i><span class="url">localhost · assistant</span></div>
-        <div class="car"><div class="track"><figure><button type="button" class="pv" aria-label="Lecture ou pause de la démonstration"><video muted loop playsinline preload="metadata" src="assets/video/demo-01.mp4" aria-label="Démonstration de l’assistant : saisie d’un profil fictif, classement des filières, analyse par IA"></video></button></figure></div><div class="ctl" hidden><span class="cnt"></span></div></div></div></div>
-      <div class="ctext">
-        <span class="st">Prototype fonctionnel en local</span>
-        <h3>Assistant d’orientation scolaire</h3>
-        <p class="role">Projet personnel · Concepteur et développeur principal</p>
-        <p>Aide les élèves béninois à choisir une filière&nbsp;: classement selon les notes et les intérêts, analyse approfondie par modèle de langage et orienteur virtuel.</p>
-        <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>LLM</li></ul>
-        <div class="links"><a href="https://github.com/mbonpre/assistant-orientation-benin" rel="noopener">GitHub</a></div>
+    <section id="portfolio" class="reveal-on-scroll">
+      <div class="section-header">
+        <div>
+          <div class="editorial-kicker">Planche sélection • Direction artistique</div>
+          <h2>Book <em>Mannequin</em></h2>
+        </div>
+        <p class="section-sub">Séries classées par registre : création visuelle, mode éditoriale et campagnes commerciales.</p>
       </div>
-    </article>
 
-    <article class="card rv" style="--d:.16s">
-      <div class="cmedia" style="padding:1rem 1rem 0"><div class="win"><div class="wbar" aria-hidden="true"><i></i><i></i><i></i><span class="url">localhost · AppMeteo (web)</span></div>
-        <div class="car"><div class="track"><figure><button type="button" class="pv" aria-label="Lecture ou pause de la démonstration"><video muted loop playsinline preload="metadata" src="assets/video/demo-02.mp4" aria-label="Démonstration d’AppMeteo : météo de la ville détectée, choix d’une autre ville"></video></button></figure></div><div class="ctl" hidden><span class="cnt"></span></div></div></div></div>
-      <div class="ctext">
-        <span class="st">Projet académique · équipe de 6</span>
-        <h3>AppMeteo</h3>
-        <p class="role">Chef de groupe · Flutter</p>
-        <p>Application météo mobile en architecture MVVM. J’ai réparti les tâches et suivi l’avancement de six étudiants.</p>
-        <ul class="tags"><li>Flutter</li><li>Dart</li><li>MVVM</li><li>Provider</li></ul>
-        <div class="links"><a href="https://github.com/mbonpre/tp-developpement-mobile-groupe-14" rel="noopener">GitHub</a></div>
+      <div class="filter-bar" role="group" aria-label="Filtrer le book">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Tout</button>
+        <button type="button" class="filter-btn" data-filter="art" aria-pressed="false">Art & Création</button>
+        <button type="button" class="filter-btn" data-filter="editorial" aria-pressed="false">Éditorial & Mode</button>
+        <button type="button" class="filter-btn" data-filter="commercial" aria-pressed="false">Commercial & Pub</button>
       </div>
-    
-    </article>
 
-    <article class="card rv" style="--d:.08s">
-      <div class="cmedia" style="padding:1rem 1rem 0"><div class="win"><div class="wbar" aria-hidden="true"><i></i><i></i><i></i><span class="url">terminal · Python</span></div>
-        <div class="car"><div class="track"><figure><button type="button" class="pv" aria-label="Lecture ou pause de la démonstration"><video muted loop playsinline preload="metadata" src="assets/video/demo-03.mp4" aria-label="Démonstration du jeu de rôle : déplacement dans un labyrinthe puis inventaire"></video></button></figure></div><div class="ctl" hidden><span class="cnt"></span></div></div></div></div>
-      <div class="ctext">
-        <span class="st">Projet académique · binôme</span>
-        <h3>Jeu de rôle en terminal</h3>
-        <p class="role">Développeur · Python</p>
-        <p>Personnages, monstres, inventaire, combats et progression en programmation orientée objet, développé à deux avec Git et GitHub.</p>
-        <ul class="tags"><li>Python</li><li>POO</li><li>Git</li></ul>
-        <div class="links"><a href="https://github.com/mbonpre/Projet-Python-L2" rel="noopener">GitHub</a></div>
+      <div class="gallery-grid" id="gallery" aria-live="polite"></div>
+
+      <div class="mobile-book-toggle-wrap" id="mobile-book-toggle-wrap" hidden>
+        <button type="button" class="mobile-book-toggle-btn" id="mobile-book-toggle" aria-expanded="false" aria-controls="gallery">Voir tout le book</button>
       </div>
-    
-    </article>
+    </section>
 
-    <article class="card rv" style="--d:.16s">
-      <div class="cmedia" style="padding:1rem 1rem 0"><div class="win"><div class="wbar" aria-hidden="true"><i></i><i></i><i></i><span class="url">localhost · MonBlog</span></div>
-        <div class="car"><div class="track" tabindex="0">
-          <figure><img src="assets/img/projet-04.jpg" alt="Accueil de MonBlog : catégories et article à la une" loading="lazy"></figure>
-          <figure><img src="assets/img/projet-05.jpg" alt="Derniers articles de MonBlog par catégorie" loading="lazy"></figure>
-          <figure><img src="assets/img/projet-06.jpg" alt="Page d’un article avec section des commentaires" loading="lazy"></figure>
-          <figure><img src="assets/img/projet-07.jpg" alt="Page d’inscription de MonBlog" loading="lazy"></figure>
-        </div><div class="ctl"><button type="button" data-d="-1" aria-label="Précédent">←</button><span class="cnt">1 / 4</span><button type="button" data-d="1" aria-label="Suivant">→</button></div></div></div></div>
-      <div class="ctext">
-        <span class="st">Projet académique · TP de Génie Logiciel</span>
-        <h3>MonBlog</h3>
-        <p class="role">Développeur · Laravel</p>
-        <p>Blog d’actualités avec catégories, article à la une, commentaires et comptes utilisateurs (Laravel Breeze). Les utilisateurs connectés gèrent leurs articles.</p>
-        <ul class="tags"><li>Laravel</li><li>PHP</li><li>Blade</li><li>Tailwind</li></ul>
-        <div class="links"><a href="https://github.com/mbonpre/laravel-monblog" rel="noopener">GitHub</a></div>
+    <section id="mensurations" class="stats-section reveal-on-scroll">
+      <div class="stats-header">
+        <div>
+          <div class="editorial-kicker">Mensurations • Studio & Casting</div>
+          <h2>Comp <em>Card</em></h2>
+        </div>
+        <div class="unit-toggle" role="group" aria-label="Unité de mesure">
+          <button type="button" id="btn-cm" class="active" aria-pressed="true">CM</button>
+          <button type="button" id="btn-us" aria-pressed="false">IN</button>
+        </div>
       </div>
-    </article>
-  </div>
-</section>
 
-<section id="formations">
-  <h2 class="rv">Formations pratiques</h2>
-  <p class="lead rv">Apprenez à concevoir des solutions concrètes, du premier programme à l’application complète. Des parcours progressifs en développement web, backend, bases de données, mobile et intégration d’IA.</p>
+      <div class="stats-grid" id="stats-grid">
+        <div class="stat-box"><div class="stat-label">Taille</div><div class="stat-value unit-val" data-cm="175" data-kind="height">1,75 m</div></div>
+        <div class="stat-box"><div class="stat-label">Épaule</div><div class="stat-value unit-val" data-cm="48.26">48 cm</div></div>
+        <div class="stat-box"><div class="stat-label">Poitrine</div><div class="stat-value unit-val" data-cm="91.44">91 cm</div></div>
+        <div class="stat-box"><div class="stat-label">Tour de taille</div><div class="stat-value unit-val" data-cm="73.66">74 cm</div></div>
+        <div class="stat-box"><div class="stat-label">Bassin</div><div class="stat-value unit-val" data-cm="91.44">91 cm</div></div>
+        <div class="stat-box"><div class="stat-label">Tour de bras</div><div class="stat-value unit-val" data-cm="40.64">41 cm</div></div>
 
-  <div class="training-intro rv">
-    <div><span class="lb">Une méthode en 3 étapes</span><h3>Apprendre. Construire. Démontrer.</h3></div>
-    <div class="training-steps">
-      <article><b>01 · Comprendre</b><p>Des notions expliquées progressivement, avec des exemples et des exercices guidés.</p></article>
-      <article><b>02 · Pratiquer</b><p>Des travaux pratiques et des mini-projets pour appliquer les notions étudiées.</p></article>
-      <article><b>03 · Valoriser</b><p>Un projet final et, lorsque cela existe dans le domaine, une orientation vers des évaluations indépendantes.</p></article>
-    </div>
-  </div>
-
-  <div class="training-controls rv">
-    <div>
-      <span class="lb">Choisissez votre niveau</span>
-      <div class="lv" id="lv" role="group" aria-label="Niveau de formation"></div>
-    </div>
-    <p class="training-hint">Vous hésitez sur le niveau ? Écrivez-moi : nous définirons ensemble votre point de départ.</p>
-  </div>
-  <div class="fgrid" id="fg" aria-live="polite"></div>
-
-  <div class="packs-heading rv">
-    <span class="lb">Parcours combinés</span>
-    <h3>Aller plus loin avec un programme structuré</h3>
-    <p>Les packs regroupent plusieurs modules complémentaires dans un même parcours.</p>
-  </div>
-  <div class="packs">
-    <div class="tile acc rv">
-      <div><span class="lb">Environ 5 mois · parcours combiné</span><h4>Full Stack Web</h4>
-      <p>Construisez progressivement une application web : interface, logique serveur, base de données et gestion de versions.</p>
-      <ul class="training-list"><li>HTML, CSS et JavaScript</li><li>PHP et Laravel</li><li>PostgreSQL et Git/GitHub</li><li>Projet web de synthèse</li></ul></div>
-      <div><div class="num">90 000 FCFA</div><p><s>120 000 FCFA</s> en modules séparés</p><a class="btn" data-msg="Bonjour, je souhaite recevoir le programme détaillé du Pack Full Stack Web." href="#contact" rel="noopener">Recevoir le programme</a></div>
-    </div>
-    <div class="tile acc rv" style="--d:.08s">
-      <div><span class="lb">Environ 5 mois · parcours combiné</span><h4>Python et IA</h4>
-      <p>Apprenez à développer un backend Python, à gérer les données et à intégrer des fonctionnalités reposant sur des API d’IA.</p>
-      <ul class="training-list"><li>Python et programmation orientée objet</li><li>PostgreSQL et SQL</li><li>FastAPI et API REST</li><li>Intégration d’IA dans un projet</li></ul></div>
-      <div><div class="num">80 000 FCFA</div><p><s>105 000 FCFA</s> en modules séparés</p><a class="btn" data-msg="Bonjour, je souhaite recevoir le programme détaillé du Pack Python et IA." href="#contact" rel="noopener">Recevoir le programme</a></div>
-    </div>
-    <div class="tile inv rv" style="--d:.16s">
-      <div><span class="lb">Accompagnement personnalisé</span><h4>Un parcours adapté à votre objectif</h4><div class="obj" id="obj" role="group" aria-label="Objectif de formation"></div></div>
-      <div><p>Le contenu et le rythme sont définis selon votre niveau et votre objectif. Cours particuliers à partir de 5 000 FCFA l’heure.</p><a class="btn" id="objgo" href="#contact" rel="noopener">Construire mon parcours</a></div>
-    </div>
-  </div>
-
-  <div class="cert-box rv">
-    <details class="mobclose" open><summary>Évaluation et certifications : comment ça marche</summary>
-    <div><span class="lb">Évaluation & reconnaissance</span><h3>Vos compétences doivent pouvoir être démontrées.</h3>
-    <p>Les formations privilégient la pratique et la réalisation de projets. À la fin d’un module, les apprenants peuvent être orientés vers des plateformes gratuites comme freeCodeCamp, où ils passent les tests et obtiennent une certification délivrée par la plateforme elle-même. Lorsque le domaine correspond à celui d’une entreprise avec laquelle je collabore, je peux aussi lui demander une attestation : elle reste libre d’accepter et rien n’est garanti. Les modules concernés et les conditions dépendent de la plateforme ou de l’entreprise et peuvent évoluer.</p></div>
-    <div class="cert-points">
-      <p><strong>Projets réalisés</strong><span>Les projets faits pendant la formation peuvent être publiés sur GitHub et montrés à un recruteur.</span></p>
-      <p><strong>Évaluation pédagogique</strong><span>Les exercices et projets permettent d’apprécier les acquis pendant la formation.</span></p>
-      <p><strong>Certification externe</strong><span>Elle est délivrée uniquement par l’organisme certificateur, après validation de ses propres exigences.</span></p>
-    </div>
-    <p class="cert-note">Aucune certification externe n’est garantie ou délivrée par le formateur. Les plateformes et modalités adaptées sont communiquées aux apprenants pendant leur parcours.</p>
-    </details>
-  </div>
-
-  <div class="training-footer rv">
-    <p><strong>Format :</strong> environ un mois par module, à raison de deux séances par semaine, en petit groupe à Parakou ou en ligne. Git et GitHub sont inclus dans les parcours concernés.</p>
-    <a class="btn pri" href="#contact" data-msg="Bonjour, je souhaite être conseillé sur le choix d’une formation.">Trouver ma formation</a>
-  </div>
-</section>
-
-<section id="avis">
-  <h2 class="rv">Ils ont travaillé avec moi</h2>
-  <p class="lead rv">Client, binôme, équipière et étudiant formé : leurs mots, sans filtre.</p>
-  <div class="rtrack" id="rt" tabindex="0" role="region" aria-label="Avis, faire défiler">
-<article class="rev"><span class="rtag">Club Anglais · Client</span><blockquote class="rq"><p>«&nbsp;Le travail (le site web du club d’anglais international YEE) a été rendu dans le délai prévu avec beaucoup de professionnalisme. Clair, pratique et facile à utiliser.&nbsp;»</p></blockquote><button type="button" class="more" hidden>Lire la suite</button><footer class="rf"><img src="assets/img/projet-08.jpg" alt="Photo du manager de l’Eagles Institute" width="96" height="96" loading="lazy"><div><cite>Manager, Eagles Institute</cite><small>Client · Club d’anglais international YEE</small><small>Photo : 9G Photography</small></div><a class="btn" id="tmct" href="#contact" rel="noopener">Contacter</a></footer></article>
-<article class="rev"><span class="rtag">Formation · Étudiant formé</span><blockquote class="rq"><p>«&nbsp;Travailler avec Précieux sur le développement de nos projets a été une expérience formidable : son écoute, sa rigueur technique et sa créativité ont fait toute la différence. Le résultat dépasse nos attentes et démontre un vrai professionnalisme.&nbsp;»</p></blockquote><button type="button" class="more" hidden>Lire la suite</button><footer class="rf"><span class="av" aria-hidden="true">FT</span><div><cite>Fidèle Tchawouo</cite><small>Étudiant en Pharmacie et entrepreneur</small></div><a class="btn" id="ct-f" href="#contact" rel="noopener" aria-label="Contacter Fidèle sur WhatsApp">Contacter</a></footer></article>
-<article class="rev"><span class="rtag">Jeu de rôle · Binôme</span><blockquote class="rq"><p>«&nbsp;Précieux a contribué activement au projet. Il a réalisé toute la partie graphique et s’est montré dynamique et impliqué tout au long du travail. Ça a été un plaisir de travailler avec lui.&nbsp;»</p></blockquote><button type="button" class="more" hidden>Lire la suite</button><footer class="rf"><img src="assets/img/projet-09.jpg" alt="Photo de Marcellin, binôme sur le jeu de rôle" width="96" height="96" loading="lazy"><div><cite>Marcellin</cite><small>Étudiant en Informatique de Gestion</small></div><a class="btn" id="ct-m" href="#contact" rel="noopener" aria-label="Contacter Marcellin sur WhatsApp">Contacter</a></footer></article>
-<article class="rev"><span class="rtag">AppMeteo · Équipe</span><blockquote class="rq"><p>«&nbsp;J’ai eu le plaisir de collaborer avec Précieux sur le projet de développement d’une application mobile de météo en Dart avec Android Studio. J’ai particulièrement apprécié son dynamisme, son sens de l’humour et surtout son implication tout au long du projet. C’est une personne enthousiaste, agréable à travailler avec et qui sait apporter une belle énergie professionnelle à une équipe.&nbsp;»</p></blockquote><button type="button" class="more" hidden>Lire la suite</button><footer class="rf"><img src="assets/img/projet-10.jpg" alt="Photo d’Immaculée Aklossou" width="96" height="96" loading="lazy"><div><cite>Immaculée Aklossou</cite><small>Développeuse web et mobile · équipe AppMeteo</small></div><a class="btn" id="ct-i" href="#contact" rel="noopener" aria-label="Contacter Immaculée sur WhatsApp">Contacter</a></footer></article>
-  </div>
-  <div class="rnav" id="rnav"><div class="dots" id="dots" aria-hidden="true"></div><button type="button" id="rp" aria-label="Avis précédent">←</button><button type="button" id="rn" aria-label="Avis suivant">→</button></div>
-</section>
-
-<section id="expertise">
-  <h2 class="rv">Expertise en un coup d’œil</h2>
-  <p class="lead rv">Les chiffres sont ceux de mes projets réels.</p>
-  <div class="bento">
-    <div class="tile acc s4 r2 rv"><span class="lb">Club Anglais</span><div><div class="num big" id="members-count">85+</div><p>membres inscrits sur la plateforme du club</p></div></div>
-    <div class="tile s4 rv" style="--d:.06s"><span class="lb">Backend</span><ul class="tags" style="margin:0"><li>Python</li><li>FastAPI</li><li>Pydantic</li><li>SQLAlchemy</li><li>PHP / Laravel</li></ul></div>
-    <div class="tile s4 rv" style="--d:.12s"><span class="lb">Frontend et mobile</span><ul class="tags" style="margin:0"><li>React</li><li>Vite</li><li>JavaScript</li><li>Tailwind</li><li>Flutter</li><li>Dart</li></ul></div>
-    <div class="tile s4 rv" style="--d:.06s"><span class="lb">Données</span><ul class="tags" style="margin:0"><li>PostgreSQL</li><li>Supabase</li><li>SQL</li><li>MCD / MLD</li></ul></div>
-    <div class="tile inv s4 rv" style="--d:.12s"><span class="lb">Intelligence artificielle</span><h4>Intégration d’API de modèles de langage</h4><p>Analyse de profil, orienteur virtuel conversationnel.</p></div>
-    <div class="tile s3 rv"><span class="lb">Projets publics</span><div class="num">6</div></div>
-    <div class="tile s3 rv" style="--d:.06s"><span class="lb">Équipe coordonnée</span><div class="num">6</div></div>
-    <div class="tile s3 rv" style="--d:.12s"><span class="lb">Code publié</span><div class="num">1×<small style="font-size:.4em;letter-spacing:0"> /semaine</small></div></div>
-    <div class="tile s3 rv" style="--d:.18s"><span class="lb">Langues</span><h4>Français<br>Anglais A2</h4></div>
-    <div class="tile s6 rv"><span class="lb"><i class="dot" style="display:inline-block;margin-right:.5rem"></i>Disponibilité</span><h4>À distance, en freelance et en stage</h4><p>Je réponds sous 24&nbsp;h.</p></div>
-    <div class="tile s6 rv" style="--d:.08s"><span class="lb">Formateur</span><h4>Je forme d’autres étudiants</h4><p>Python, C, web, PHP, Laravel, FastAPI, PostgreSQL, IA. <a href="#formations" style="color:var(--ac)">Voir les formations →</a></p></div>
-  </div>
-</section>
-
-<section id="apropos">
-  <div class="about">
-    <div class="ph rv" role="img" aria-label="Emplacement de ma photo">PN</div>
-    <div class="rv">
-      <h2>À propos</h2>
-      <p>Étudiant en troisième année d’Informatique de Gestion à l’IUT de Parakou, je pratique le développement web depuis 2 ans, dont un parcours d’auto-formation intensif de 12 mois. Ce qui me motive : mettre la technique au service de besoins concrets, ici, à Parakou.</p>
-      <div class="vals">
-        <div><strong>Donner espoir</strong><span>Un élève qui voit clairement ses filières choisit avec confiance.</span></div>
-        <div><strong>Valoriser ce qui existe ici</strong><span>Les besoins et les talents du Bénin sont la matière première de mes projets.</span></div>
-        <div><strong>Oser apprendre seul</strong><span>Code publié chaque semaine, équipe dirigée&nbsp;: je construis en public.</span></div>
+        <div class="stat-box stat-extra"><div class="stat-label">Longueur pantalon</div><div class="stat-value unit-val" data-cm="101.6">102 cm</div></div>
+        <div class="stat-box stat-extra"><div class="stat-label">Tour de col</div><div class="stat-value unit-val" data-cm="40.64">41 cm</div></div>
+        <!-- À CONFIRMER avec Théo : corsage, poignet et cheville (valeurs non converties) -->
+        <div class="stat-box stat-extra"><div class="stat-label">Corsage</div><div class="stat-value unit-val" data-cm="23-31">23–31 cm</div></div>
+        <div class="stat-box stat-extra"><div class="stat-label">Poignet</div><div class="stat-value unit-val" data-cm="9">9 cm</div></div>
+        <div class="stat-box stat-extra"><div class="stat-label">Manche courte</div><div class="stat-value unit-val" data-cm="25.4">25 cm</div></div>
+        <div class="stat-box stat-extra"><div class="stat-label">Manche longue</div><div class="stat-value unit-val" data-cm="59.69">60 cm</div></div>
+        <div class="stat-box stat-extra"><div class="stat-label">Longueur short</div><div class="stat-value unit-val" data-cm="53.34">53 cm</div></div>
+        <div class="stat-box stat-extra"><div class="stat-label">Cheville</div><div class="stat-value unit-val" data-cm="13.5-22">13.5–22 cm</div></div>
       </div>
+
+      <div class="stats-more-wrap">
+        <button type="button" class="stats-more-btn" id="stats-more-btn" aria-expanded="false" aria-controls="stats-grid">Voir toutes les mesures (14)</button>
+      </div>
+    </section>
+
+    <section id="parcours" class="parcours-section reveal-on-scroll">
+      <div class="section-header">
+        <div>
+          <div class="editorial-kicker">Récit • À hauteur d’objectif</div>
+          <h2>Mon <em>Parcours</em></h2>
+        </div>
+        <p class="section-sub">Ce que ça fait d’entrer dans la lumière, de tenir le cadre et de construire une présence.</p>
+      </div>
+      <div class="parcours-story">
+        <blockquote class="parcours-lead">
+          « Tout commence dans le silence d’une seconde avant le déclic : le souffle se pose, l’épaule s’aligne, et le corps raconte ce que les mots n’ont pas besoin de dire. »
+        </blockquote>
+        <ol class="parcours-beats">
+          <li class="parcours-beat">
+            <span class="beat-dot" aria-hidden="true"></span>
+            <div class="beat-body">
+              <img class="beat-photo" src="images/img_22.jpeg" width="1010" height="1599" loading="lazy" decoding="async" alt="Allure de rue à Parakou" />
+              <div class="beat-meta">Chapitre 01 • Parakou</div>
+              <h3>Apprendre le poids du cadre</h3>
+              <p>Au début, je cherchais mes marques. Dans les rues chaudes de Parakou ou sur un coin de mur brut, j’ai compris qu’un mannequin ne « pose » pas : il habite l’espace, il écoute la lumière, il laisse tomber ce qui est de trop.</p>
+            </div>
+          </li>
+          <li class="parcours-beat">
+            <span class="beat-dot" aria-hidden="true"></span>
+            <div class="beat-body">
+              <img class="beat-photo" src="images/img_14.jpeg" width="1080" height="1440" loading="lazy" decoding="async" alt="Costume métallique" />
+              <div class="beat-meta">Chapitre 02 • Éditorial & Matière</div>
+              <h3>Devenir sculpture vivante</h3>
+              <p>Quand on me glisse un costume métallique, un drap lourd ou une coupe franche, je sens la matière prendre le relais. J’aime ces séries où l’on frôle le tableau : un angle de mâchoire, un menton relevé, une tension maîtrisée.</p>
+            </div>
+          </li>
+          <li class="parcours-beat">
+            <span class="beat-dot" aria-hidden="true"></span>
+            <div class="beat-body">
+              <img class="beat-photo" src="images/img_18.jpeg" width="1066" height="1599" loading="lazy" decoding="async" alt="Architecture" />
+              <div class="beat-meta">Chapitre 03 • Aujourd’hui & Demain</div>
+              <h3>Tenir la route, du Nord-Bénin aux plateaux</h3>
+              <p>Aujourd’hui, je sais m’adapter vite : passer d’un lookbook de créateur à une campagne commerciale sans perdre mon axe. Prêt pour Parakou, Cotonou, l’Afrique de l’Ouest et chaque plateau qui demande du relief.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="booking" class="reveal-on-scroll">
+      <div class="section-header">
+        <div>
+          <div class="editorial-kicker">Disponibilités • Parakou & International</div>
+          <h2>Booking & <em>Contact</em></h2>
+        </div>
+        <p class="section-sub">Basé à Parakou (Nord-Bénin). Disponible pour Cotonou, Afrique de l'Ouest et international.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Collaborons sur votre prochain projet.</h3>
+          <p>Campagnes publicitaires, lookbooks de créateurs, performances artistiques, clips ou shootings commerciaux.</p>
+          <div class="contact-actions">
+            <a class="whatsapp-btn" id="wa-link" href="https://wa.me/2290146059240?text=Bonjour%20Th%C3%A9o%20Tok%2C%20je%20vous%20contacte%20suite%20%C3%A0%20la%20visite%20de%20votre%20portfolio%20pour%20un%20projet." target="_blank" rel="noopener noreferrer">Contacter sur WhatsApp</a>
+          </div>
+          <div class="contact-email-box">
+            <span>Email :</span>
+            <a href="mailto:theodoretokpanou@gmail.com">theodoretokpanou@gmail.com</a>
+            <button type="button" class="copy-email-btn" id="copy-email-btn">Copier</button>
+          </div>
+        </div>
+
+        <form id="booking-form" name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="booking" />
+          <p class="sr-only" aria-hidden="true"><label>Ne pas remplir : <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <div>
+            <label class="sr-only" for="booking-name">Votre nom, marque ou agence</label>
+            <input type="text" id="booking-name" name="name" placeholder="Votre nom / Marque / Agence" autocomplete="organization" maxlength="120" required />
+          </div>
+          <div>
+            <label class="sr-only" for="booking-email">Votre email professionnel</label>
+            <input type="email" id="booking-email" name="email" placeholder="Votre email professionnel" autocomplete="email" inputmode="email" maxlength="160" required />
+          </div>
+          <div>
+            <label class="field-label" for="booking-type">Type de projet</label>
+            <select id="booking-type" name="type">
+              <option value="Campagne Publicitaire / Commercial">Type de projet : Campagne Publicitaire / Commercial</option>
+              <option value="Art & Création Moderne / Éditorial">Art & Création Moderne / Éditorial</option>
+              <option value="Défilé / Lookbook">Défilé / Lookbook</option>
+              <option value="Autre collaboration">Autre collaboration</option>
+            </select>
+          </div>
+          <div>
+            <label class="sr-only" for="booking-message">Détails du projet</label>
+            <textarea id="booking-message" name="message" rows="4" maxlength="1500" placeholder="Décrivez brièvement le projet, les dates et le lieu..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Envoyer la demande</button>
+          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Théo Tok — Book Mannequin • Nord-Bénin
+    <span aria-hidden="true"> • </span>
+    Site conçu par <a href="https://precieux-namboni-dev.netlify.app/" target="_blank" rel="noopener noreferrer">Précieux Namboni</a>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galerie plein écran" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lb-close" aria-label="Fermer">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lb-prev" aria-label="Photo précédente">&#8249;</button>
+    <img id="lb-img" src="" alt="Photo du book en plein écran" />
+    <div class="lightbox-meta" aria-live="polite">
+      <div class="lightbox-caption" id="lb-caption"></div>
+      <div class="lightbox-sub" id="lb-sub"></div>
     </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lb-next" aria-label="Photo suivante">&#8250;</button>
   </div>
-</section>
 
-<section id="contact" style="padding-bottom:1rem">
-  <div class="end rv">
-    <h2>Travaillons ensemble.</h2>
-    <p class="lead" style="margin-inline:auto">Missions à distance en freelance, stages&nbsp;: je réponds sous 24&nbsp;h.</p>
-    <div class="cta"><a class="btn pri" id="mail" href="#contact">Écrire un e-mail</a><a class="btn" id="tel" href="#contact">Appeler</a><a class="btn" id="wa" href="#contact" rel="noopener">WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/precieux-namboni" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/mbonpre" rel="noopener">GitHub</a><a class="btn" href="https://www.facebook.com/share/1AAg3Xg6MP/" target="_blank" rel="noopener">Facebook</a><a class="btn" href="assets/cv/CV_Namboni_Precieux.pdf" target="_blank" rel="noopener">CV (PDF)</a></div>
-  </div>
-</section>
-</div>
-</main>
-<footer>Parakou, Bénin · Site statique, sans cookie ni traceur.</footer>
+  <script>
+  (() => {
+    'use strict';
+    const $ = (s, r = document) => r.querySelector(s);
+    const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+    const CFG = window.THEO_CONFIG || {};
+    const EMAIL = 'theodoretokpanou@gmail.com';
+    const mqMobile = window.matchMedia('(max-width: 600px)');
+    const previewLimit = () => (mqMobile.matches ? 8 : 12);
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const LABELS = { art: 'Art & Création', editorial: 'Éditorial & Mode', commercial: 'Commercial & Pub' };
 
-<script src="js/main.js" defer></script>
-<script src="js/mobile.js" defer></script>
-<script src="js/formations.js" defer></script>
-<script src="js/contact.js" defer></script>
-<script src="js/avis.js" defer></script>
-<script src="js/photos.js" defer></script>
-<script src="js/stats.js" defer></script>
+    const STATIC_PHOTOS = [
+      ['img_14', 'Sculpture Métallique', 'art', 1080, 1440], ['img_10', 'Corps Sacré — Profil', 'art', 1066, 1599],
+      ['img_11', 'Corps Sacré — Face', 'art', 1080, 1440], ['img_06', 'Élévation Dorée', 'art', 1080, 1080],
+      ['img_02', 'Immersion I', 'art', 1080, 1440], ['img_17', 'Immersion II — Ciel', 'art', 1080, 1440],
+      ['img_19', 'Immersion III', 'art', 784, 1095], ['img_04', 'Clair-Obscur Royal', 'art', 1070, 1070],
+      ['img_08', 'Gravité & Lin', 'art', 719, 824], ['img_23', 'Racines', 'art', 900, 1350],
+      ['img_01', 'Regard Jaune I', 'editorial', 1062, 1600], ['img_03', 'Regard Jaune II', 'editorial', 1066, 1599],
+      ['img_21', 'Layering Studio', 'editorial', 1065, 1599], ['img_09', 'Silhouette Texturée', 'editorial', 1070, 1428],
+      ['img_24', 'Tailoring Brut I', 'editorial', 900, 1350], ['img_16', 'Tailoring Brut II', 'editorial', 1080, 1440],
+      ['img_15', 'Noir Absolu', 'editorial', 1080, 1440], ['img_07', 'Architecture I', 'editorial', 1080, 1440],
+      ['img_18', 'Architecture II', 'editorial', 1066, 1599], ['img_26', 'Denim Upcyclé I', 'commercial', 1080, 1440],
+      ['img_25', 'Denim Upcyclé II', 'commercial', 1080, 1440], ['img_05', 'Marché & Tradition I', 'commercial', 1066, 1600],
+      ['img_13', 'Marché & Tradition II', 'commercial', 1080, 1440], ['img_12', 'Graphisme Urbain', 'commercial', 900, 1350],
+      ['img_20', 'Tropical Acoustic', 'commercial', 1066, 1599], ['img_22', 'Allure de Rue', 'commercial', 1010, 1599]
+    ].map(([f, title, cat, w, h]) => ({ src: `images/${f}.jpeg`, full: `images/${f}.jpeg`, title, cat, w, h }));
+
+    const themeBtn = $('#theme-toggle');
+    if (themeBtn) {
+      const syncTheme = () => {
+        const isLight = document.documentElement.dataset.theme === 'light';
+        themeBtn.textContent = isLight ? '☾' : '☀';
+        themeBtn.setAttribute('aria-label', isLight ? 'Activer le thème sombre' : 'Activer le thème clair');
+      };
+      syncTheme();
+      themeBtn.addEventListener('click', () => {
+        const nextLight = document.documentElement.dataset.theme !== 'light';
+        if (nextLight) document.documentElement.dataset.theme = 'light';
+        else delete document.documentElement.dataset.theme;
+        try { localStorage.setItem('theo-theme', nextLight ? 'light' : 'dark'); } catch {}
+        syncTheme();
+      });
+    }
+
+    const progressEl = $('#scroll-progress');
+    const siteNav = $('#site-nav');
+    let ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        progressEl.style.transform = `scaleX(${max > 0 ? Math.min(1, window.scrollY / max) : 0})`;
+        siteNav.classList.toggle('is-scrolled', window.scrollY > 40);
+        ticking = false;
+      });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    onScroll();
+
+    const revealEls = $$('.reveal-on-scroll');
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      const io = new IntersectionObserver((entries, obs) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); } });
+      }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
+      revealEls.forEach(el => io.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('is-visible'));
+    }
+
+    const galleryEl = $('#gallery');
+    const toggleWrap = $('#mobile-book-toggle-wrap');
+    const toggleBtn = $('#mobile-book-toggle');
+    let entries = [];
+    let filter = 'all';
+    let swapTimer = null;
+
+    function cld(url, w) {
+      if (!/^https:\/\/res\.cloudinary\.com\//.test(url)) return url;
+      const t = `c_limit,w_${w}`;
+      return url.includes('/upload/f_auto,q_auto/')
+        ? url.replace('/upload/f_auto,q_auto/', `/upload/f_auto,q_auto,${t}/`)
+        : url.replace('/upload/', `/upload/${t}/`);
+    }
+
+    function buildItem(p) {
+      const el = document.createElement('div');
+      el.className = 'gallery-item';
+      el.dataset.cat = p.cat;
+      el.setAttribute('role', 'button');
+      el.tabIndex = 0;
+      el.setAttribute('aria-label', `Agrandir : ${p.title}`);
+
+      const img = new Image();
+      img.className = 'editorial-photo';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.alt = p.title;
+      if (p.w && p.h) { img.width = p.w; img.height = p.h; }
+      else {
+        el.classList.add('is-pending');
+        const done = () => el.classList.remove('is-pending');
+        img.addEventListener('load', done, { once: true });
+        img.addEventListener('error', done, { once: true });
+      }
+      img.src = p.src;
+
+      const ov = document.createElement('div');
+      ov.className = 'gallery-overlay';
+      const title = document.createElement('span');
+      title.className = 'gallery-title';
+      title.textContent = p.title;
+      ov.append(title);
+      el.append(img, ov);
+      return { el, p };
+    }
+
+    function matches(entry) { return filter === 'all' || entry.p.cat === filter; }
+
+    function applyLayout() {
+      const vis = entries.filter(matches);
+      entries.forEach(e => { e.el.hidden = !matches(e); });
+      vis.forEach((e, i) => {
+        e.el.classList.toggle('is-tall', i % 3 === 2);
+        e.el.classList.toggle('mobile-overflow', i >= previewLimit());
+      });
+      const expanded = galleryEl.classList.contains('is-expanded');
+      toggleWrap.hidden = vis.length <= previewLimit();
+      toggleBtn.textContent = expanded ? 'Réduire la sélection' : `Voir tout le book (${vis.length} visuels)`;
+      toggleBtn.setAttribute('aria-expanded', String(expanded));
+    }
+
+    (mqMobile.addEventListener ? mqMobile.addEventListener('change', () => applyLayout()) : mqMobile.addListener(() => applyLayout()));
+
+    function setFilter(next) {
+      if (next === filter) return;
+      filter = next;
+      $$('.filter-btn').forEach(b => {
+        const on = b.dataset.filter === next;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', String(on));
+      });
+      clearTimeout(swapTimer);
+      if (reduceMotion) { applyLayout(); return; }
+      galleryEl.style.minHeight = `${galleryEl.offsetHeight}px`;
+      galleryEl.classList.add('is-swapping');
+      swapTimer = setTimeout(() => {
+        applyLayout();
+        galleryEl.classList.remove('is-swapping');
+        setTimeout(() => { galleryEl.style.minHeight = ''; }, 320);
+      }, 170);
+    }
+
+    $$('.filter-btn').forEach(b => b.addEventListener('click', () => setFilter(b.dataset.filter)));
+
+    toggleBtn.addEventListener('click', () => {
+      const expanded = galleryEl.classList.toggle('is-expanded');
+      applyLayout();
+      if (!expanded) $('#portfolio').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    });
+
+    function mount(list, prepend) {
+      const built = list.map(buildItem);
+      const frag = document.createDocumentFragment();
+      built.forEach(b => frag.appendChild(b.el));
+      if (prepend) { galleryEl.prepend(frag); entries = built.concat(entries); }
+      else { galleryEl.appendChild(frag); entries = entries.concat(built); }
+      applyLayout();
+    }
+
+    galleryEl.addEventListener('click', e => {
+      const el = e.target.closest('.gallery-item');
+      if (el) openLb(el);
+    });
+    galleryEl.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const el = e.target.closest('.gallery-item');
+      if (el) { e.preventDefault(); openLb(el); }
+    });
+
+    const lb = $('#lightbox'), lbImg = $('#lb-img'), lbCap = $('#lb-caption'), lbSub = $('#lb-sub'), lbClose = $('#lb-close');
+    let lbList = [], lbIdx = 0, lbOpener = null, lbPushed = false;
+
+    function lbPreload(i) {
+      if (!lbList.length) return;
+      const p = lbList[(i + lbList.length) % lbList.length];
+      new Image().src = p.full;
+    }
+    function lbShow(i) {
+      lbIdx = (i + lbList.length) % lbList.length;
+      const p = lbList[lbIdx];
+      lbImg.classList.add('is-loading');
+      lbImg.src = p.full;
+      lbImg.alt = p.title;
+      lbCap.textContent = p.title;
+      lbSub.textContent = `${LABELS[p.cat] || 'Portfolio'} • ${lbIdx + 1} / ${lbList.length}`;
+      lbPreload(lbIdx + 1);
+      lbPreload(lbIdx - 1);
+    }
+    ['load', 'error'].forEach(ev => lbImg.addEventListener(ev, () => lbImg.classList.remove('is-loading')));
+
+    function openLb(el) {
+      const vis = entries.filter(matches);
+      lbList = vis.map(e => ({ ...e.p, full: cld(e.p.full, 1800) }));
+      const idx = vis.findIndex(e => e.el === el);
+      if (idx < 0) return;
+      lbOpener = el;
+      lb.classList.add('open');
+      lb.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('lb-open');
+      lbShow(idx);
+      lbClose.focus({ preventScroll: true });
+      if (!lbPushed) { history.pushState({ lb: 1 }, ''); lbPushed = true; }
+    }
+    function closeLb(fromPop) {
+      if (!lb.classList.contains('open')) return;
+      lb.classList.remove('open');
+      lb.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('lb-open');
+      if (lbOpener) lbOpener.focus({ preventScroll: true });
+      if (lbPushed) { lbPushed = false; if (!fromPop) history.back(); }
+    }
+    window.addEventListener('popstate', () => { lbPushed = false; closeLb(true); });
+
+    lbClose.addEventListener('click', () => closeLb());
+    $('#lb-prev').addEventListener('click', () => lbShow(lbIdx - 1));
+    $('#lb-next').addEventListener('click', () => lbShow(lbIdx + 1));
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLb();
+      else if (e.key === 'ArrowLeft') lbShow(lbIdx - 1);
+      else if (e.key === 'ArrowRight') lbShow(lbIdx + 1);
+      else if (e.key === 'Tab') {
+        const f = $$('button', lb);
+        const first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+
+    let tx = 0, ty = 0;
+    lb.addEventListener('touchstart', e => { tx = e.changedTouches[0].clientX; ty = e.changedTouches[0].clientY; }, { passive: true });
+    lb.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].clientX - tx;
+      const dy = e.changedTouches[0].clientY - ty;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) lbShow(lbIdx + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+
+    function loadScript(src) {
+      return new Promise((ok, ko) => {
+        const s = document.createElement('script');
+        s.src = src; s.async = true; s.onload = ok; s.onerror = ko;
+        document.head.appendChild(s);
+      });
+    }
+    async function loadDynamicPhotos() {
+      if (!CFG.SUPABASE_URL || !CFG.SUPABASE_ANON_KEY || CFG.SUPABASE_URL.includes('TON-PROJET')) return;
+      try {
+        await loadScript('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2');
+        const sb = window.supabase.createClient(CFG.SUPABASE_URL, CFG.SUPABASE_ANON_KEY);
+        const { data, error } = await sb.from('portfolio_photos')
+          .select('title,category,image_url,created_at')
+          .order('created_at', { ascending: false })
+          .limit(200);
+        if (error) throw error;
+        const fresh = (data || [])
+          .filter(r => r && typeof r.image_url === 'string' && /^https:\/\//.test(r.image_url))
+          .map(r => ({
+            src: cld(r.image_url, 900),
+            full: r.image_url,
+            title: String(r.title || 'Sans titre'),
+            cat: LABELS[r.category] ? r.category : 'editorial'
+          }));
+        if (fresh.length) mount(fresh, true);
+      } catch (err) {
+        console.warn('Chargement des photos en ligne :', err && err.message ? err.message : err);
+      }
+    }
+
+    const unitVals = $$('.unit-val');
+    function fmt(raw, unit, kind) {
+      if (kind === 'height') {
+        if (unit === 'in') { const t = Math.round(Number(raw) / 2.54); return `${Math.floor(t / 12)}′${t % 12}″`; }
+        return `${(Number(raw) / 100).toFixed(2).replace('.', ',')} m`;
+      }
+      const out = raw.split('-').map(Number).map(n => unit === 'in' ? (n / 2.54).toFixed(1).replace(/\.0$/, '') : String(Math.round(n))).join('–');
+      return unit === 'in' ? `${out}"` : `${out} cm`;
+    }
+    function setUnit(unit) {
+      unitVals.forEach(el => { el.textContent = fmt(el.dataset.cm, unit, el.dataset.kind); });
+      $('#btn-cm').classList.toggle('active', unit === 'cm');
+      $('#btn-us').classList.toggle('active', unit === 'in');
+      $('#btn-cm').setAttribute('aria-pressed', String(unit === 'cm'));
+      $('#btn-us').setAttribute('aria-pressed', String(unit === 'in'));
+    }
+    $('#btn-cm').addEventListener('click', () => setUnit('cm'));
+    $('#btn-us').addEventListener('click', () => setUnit('in'));
+
+    const statsGrid = $('#stats-grid');
+    const statsMoreBtn = $('#stats-more-btn');
+    statsMoreBtn.addEventListener('click', () => {
+      const open = statsGrid.classList.toggle('is-expanded');
+      statsMoreBtn.textContent = open ? 'Réduire les mesures' : 'Voir toutes les mesures (14)';
+      statsMoreBtn.setAttribute('aria-expanded', String(open));
+    });
+
+    const copyBtn = $('#copy-email-btn');
+    copyBtn.addEventListener('click', async () => {
+      let ok = false;
+      try { await navigator.clipboard.writeText(EMAIL); ok = true; }
+      catch {
+        try {
+          const t = document.createElement('textarea');
+          t.value = EMAIL; t.style.position = 'fixed'; t.style.opacity = '0';
+          document.body.appendChild(t); t.select();
+          ok = document.execCommand('copy'); t.remove();
+        } catch { ok = false; }
+      }
+      copyBtn.textContent = ok ? 'Copié' : EMAIL;
+      setTimeout(() => { copyBtn.textContent = 'Copier'; }, 2200);
+    });
+
+    if (CFG.WHATSAPP_NUMBER) {
+      const wa = $('#wa-link');
+      wa.href = `https://wa.me/${CFG.WHATSAPP_NUMBER}?text=${encodeURIComponent('Bonjour Théo Tok, je vous contacte suite à la visite de votre portfolio pour un projet.')}`;
+    }
+
+    const form = $('#booking-form');
+    const feedback = $('#form-feedback');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const nameEl = $('#booking-name'), mailEl = $('#booking-email');
+      const nom = nameEl.value.trim();
+      const emailClient = mailEl.value.trim();
+      const type = $('#booking-type').value;
+      const details = $('#booking-message').value.trim();
+
+      if (!nom) { feedback.textContent = 'Merci d’indiquer votre nom ou celui de votre marque.'; nameEl.focus(); return; }
+      if (!mailEl.checkValidity() || !emailClient) { feedback.textContent = 'Merci de saisir un email valide pour que Théo puisse vous répondre.'; mailEl.focus(); return; }
+
+      const subject = `Booking / Collaboration — ${type} (${nom})`;
+      const body = `Bonjour Théo Tok,\n\nNom / Agence : ${nom}\nEmail de contact : ${emailClient}\nType de projet : ${type}\n\nDétails du projet :\n${details || 'Non précisés'}`;
+
+      function mailFallback(prefix) {
+        feedback.textContent = prefix;
+        const alt = document.createElement('a');
+        alt.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        alt.target = '_blank'; alt.rel = 'noopener noreferrer';
+        alt.textContent = 'Rien ne s’ouvre ? Utiliser Gmail';
+        feedback.appendChild(alt);
+        window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      }
+
+      const submitBtn = form.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      feedback.textContent = 'Envoi en cours…';
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      }).then(r => {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        feedback.textContent = 'Merci, votre demande est bien envoyée. Théo vous répondra par email.';
+        form.reset();
+      }).catch(() => {
+        mailFallback('L’envoi direct a échoué : ouverture de votre messagerie vers ' + EMAIL + '… ');
+      }).finally(() => { submitBtn.disabled = false; });
+    });
+
+    const hero = $('.hero');
+    const heroVisual = $('#hero-visual');
+    function replayHero() {
+      if (reduceMotion) return;
+      hero.classList.add('is-replaying');
+      void hero.offsetWidth;
+      hero.classList.remove('is-replaying');
+    }
+    heroVisual.addEventListener('click', replayHero);
+    heroVisual.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); replayHero(); } });
+
+    mount(STATIC_PHOTOS, false);
+    (window.requestIdleCallback || (cb => setTimeout(cb, 600)))(loadDynamicPhotos);
+  })();
+  </script>
 </body>
 </html>
