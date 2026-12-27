@@ -3,8 +3,8 @@
   var root = document.documentElement;
   var mqMotion = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : null;
   var mqScheme = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
-  var saveData = navigator.connection && navigator.connection.saveData;
-  var still = !!((mqMotion && mqMotion.matches) || saveData);
+  var saveData = !!(navigator.connection && navigator.connection.saveData);
+  var calm = !!(mqMotion && mqMotion.matches);
 
   var box = document.createElement('div');
   box.className = 'genes';
@@ -15,12 +15,12 @@
   var ctx = cv.getContext('2d');
   if (!ctx) return;
 
-  var lite = innerWidth < 720 || (navigator.hardwareConcurrency || 4) <= 4;
+  var lite = innerWidth < 720 || saveData || (navigator.hardwareConcurrency || 4) <= 4;
   var TAU = Math.PI * 2, FOV = 600, PT = 60, CH = 12;
   var THR = lite ? 5 : 10;
   var W = 0, H = 0, dpr = 1, dark = false, density = 1;
   var ac = [11, 122, 79], lime = [170, 205, 70];
-  var px = -999, py = -999, t = still ? 4 : 0, sv = 0, lastY = window.pageYOffset || 0, drift = 0;
+  var px = -999, py = -999, t = 0, sv = 0, lastY = window.pageYOffset || 0, drift = 0;
   var raf = 0, last = 0, slow = 0;
   var spr = [], haze = null, rampCol = [];
   var X = 0, Y = 0, Z = 0, NR = 0;
@@ -124,14 +124,14 @@
     gL = hh.len * H; gr = hh.r * (small ? 0.7 : 1); gT = hh.T; gps = hh.ps;
     var P = H + gL;
     var hx = (small ? (idx === 0 ? 0.84 : 0.1) : hh.x) * W;
-    var yc = hh.y * H - (window.pageYOffset || 0) * hh.par;
+    var yc = hh.y * H - (calm ? 0 : (window.pageYOffset || 0) * hh.par);
     var v = yc + gL / 2;
     v = ((v % P) + P) % P;
     gyc = v - gL / 2;
-    var al = hh.tilt + 0.1 * Math.sin(t * 0.23 + hh.ps) + clamp(sv * 0.00005, -0.12, 0.12);
+    var al = hh.tilt + 0.1 * (small ? 1.5 : 1) * Math.sin(t * 0.23 + hh.ps) + clamp(sv * 0.00005, -0.12, 0.12);
     gxc = hx + 30 * Math.sin(t * 0.17 + hh.ps * 1.3) + (px > -900 ? (px / W - 0.5) * -16 : 0);
     gdx = Math.sin(al); gdy = Math.cos(al); gqx = Math.cos(al); gqy = -Math.sin(al);
-    gphi = t * 0.28 + drift + hh.ph;
+    gphi = t * 0.28 * (small ? 1.35 : 1) + drift + hh.ph;
     var K = (dark ? 0.9 : 1.1) * hh.a * (small ? 0.85 : 1);
     var q, hz;
     for (q = 0; q < 6; q++) {
@@ -197,19 +197,39 @@
     if (dt > 0.034) { slow++; } else { slow = 0; }
     if (slow > 40 && density > 0.35) { density = Math.max(0.35, density - 0.25); slow = 0; }
     var y = window.pageYOffset || 0;
-    sv += ((y - lastY) / dt - sv) * 0.08;
+    if (calm) { sv = 0; } else {
+      sv += ((y - lastY) / dt - sv) * 0.08;
+      drift += clamp(sv * 0.0004, -0.04, 0.04);
+    }
     lastY = y;
-    drift += clamp(sv * 0.0004, -0.04, 0.04);
-    t += dt;
+    t += dt * (calm ? 0.35 : 1);
     draw();
     raf = requestAnimationFrame(loop);
   }
-  function start() { if (!still && !raf) { last = 0; raf = requestAnimationFrame(loop); } }
+  function start() { if (!raf) { last = 0; raf = requestAnimationFrame(loop); } }
 
-  window.addEventListener('pointermove', function (e) { px = e.clientX; py = e.clientY; if (still) draw(); }, { passive: true });
+  window.addEventListener('pointermove', function (e) { px = e.clientX; py = e.clientY; }, { passive: true });
   document.addEventListener('pointerleave', function () { px = -999; py = -999; }, { passive: true });
+  var tapT = 0;
+  function touchAt(e) {
+    var f = e.touches && e.touches[0];
+    if (!f) return;
+    clearTimeout(tapT);
+    px = f.clientX; py = f.clientY;
+  }
+  function touchEnd() { clearTimeout(tapT); tapT = setTimeout(function () { px = -999; py = -999; }, 500); }
+  window.addEventListener('touchstart', touchAt, { passive: true });
+  window.addEventListener('touchmove', touchAt, { passive: true });
+  window.addEventListener('touchend', touchEnd, { passive: true });
+  window.addEventListener('touchcancel', touchEnd, { passive: true });
   var rt = 0;
-  window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(size, 120); });
+  window.addEventListener('resize', function () {
+    clearTimeout(rt);
+    rt = setTimeout(function () {
+      if (Math.abs((root.clientWidth || innerWidth) - W) < 2 && Math.abs(innerHeight - H) < 160) return;
+      size();
+    }, 120);
+  });
   readTheme();
   if (window.MutationObserver) {
     new MutationObserver(function () { readTheme(); draw(); }).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
