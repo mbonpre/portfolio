@@ -8,3 +8,21 @@
 
 /assets/cv/*
   Content-Security-Policy: default-src 'self'; object-src 'self'; frame-ancestors 'none'
+
+/assets/img/projet-08.jpg
+  X-Robots-Tag: noindex
+
+/assets/img/projet-09.jpg
+  X-Robots-Tag: noindex
+
+/assets/img/projet-10.jpg
+  X-Robots-Tag: noindex
+
+/assets/img/projet-theo.jpg
+  X-Robots-Tag: noindex
+
+/assets/img/projet-02.jpg
+  X-Robots-Tag: noindex
+
+/assets/img/projet-03.jpg
+  X-Robots-Tag: noindex
